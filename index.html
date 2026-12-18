@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>KZ BRAINROT STORE</title>
+<style>
+:root{--bg:#090909;--panel:#151515;--red:#ed1c24;--muted:#a6a6a6;--line:#292929}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 80% 0%,#3a080b 0,transparent 32%),var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#090909eF;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.nav{max-width:1120px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{font-weight:900;letter-spacing:1px;font-size:19px}.brand span{color:var(--red)}
+.pill{border:1px solid #5a1a1d;color:#ff777b;border-radius:30px;padding:7px 11px;font-size:11px;font-weight:bold;letter-spacing:1px}
+main{max-width:1120px;margin:auto;padding:35px 22px 70px}
+.hero{padding:48px 28px;border:1px solid #4b171a;border-radius:22px;background:linear-gradient(115deg,#1c090a,#111 60%,#26090c);position:relative;overflow:hidden}
+.kicker{color:#ff656b;font-size:12px;font-weight:bold;letter-spacing:3px}
+h1{font-size:clamp(36px,7vw,66px);line-height:.98;margin:14px 0;letter-spacing:-2px}
+h1 span{color:var(--red)}
+.hero p{color:#c4c4c4;max-width:520px;line-height:1.6}
+.note{display:inline-block;margin-top:14px;padding:10px 13px;background:#ffffff0b;border:1px solid #ffffff1b;border-radius:9px;color:#ddd;font-size:12px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:34px 0 17px}
+h2{margin:0;font-size:23px}.sub{color:var(--muted);font-size:13px;margin-top:6px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+input,select{background:#141414;border:1px solid #343434;color:#fff;border-radius:10px;padding:12px;font-size:14px}
+input{flex:1;min-width:180px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:linear-gradient(160deg,#191919,#101010);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s}
+.card:hover{transform:translateY(-3px);border-color:#8e2429}
+.art{height:155px;display:grid;place-items:center;background:radial-gradient(circle,#4c1015,#191010 60%,#111);font-size:58px}
+.cardbody{padding:15px}.card h3{margin:0 0 7px;font-size:17px}
+.meta{color:var(--muted);font-size:12px}
+.status{display:inline-block;margin-top:12px;padding:6px 9px;border-radius:20px;background:#183321;color:#8de0a4;font-size:11px;font-weight:bold}
+.status.collected{background:#292929;color:#c3c3c3}
+footer{border-top:1px solid var(--line);padding:22px;text-align:center;color:#888;font-size:12px;line-height:1.7}
+.empty{display:none;color:#aaa;padding:25px;text-align:center;border:1px dashed #444;border-radius:12px}
+@media(max-width:600px){.nav{padding:14px 16px}main{padding:22px 15px 50px}.hero{padding:35px 20px}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">KZ <span>BRAINROT</span> STORE</div><div class="pill">GAMING COLLECTION</div></div></header>
+<main>
+<section class="hero">
+<div class="kicker">WELCOME TO THE COLLECTION</div>
+<h1>BRAINROT<br><span>GALLERY.</span></h1>
+<p>Tempat memaparkan koleksi Brainrot kamu. Lihat nama, maklumat dan status setiap koleksi dalam satu tempat.</p>
+<div class="note">⚡ BLACK • RED • GAMING PROFESSIONAL</div>
+</section>
+<div class="section-head"><div><h2>Koleksi Brainrot</h2><div class="sub">Galeri koleksi — contoh item boleh kamu ubah dalam kod.</div></div></div>
+<div class="controls">
+<input id="search" type="search" placeholder="Cari nama Brainrot..." aria-label="Cari Brainrot">
+<select id="filter" aria-label="Tapis koleksi"><option value="all">Semua status</option><option value="available">Available</option><option value="collected">Collected</option></select>
+</div>
+<div class="grid" id="grid">
+<article class="card" data-status="collected" data-name="Brainrot contoh 1">
+<div class="art">👾</div><div class="cardbody"><h3>Brainrot Contoh 1</h3><div class="meta">Mutasi: Tiada · Koleksi contoh</div><span class="status collected">COLLECTED</span></div></article>
+<article class="card" data-status="available" data-name="Brainrot contoh 2">
+<div class="art">🔥</div><div class="cardbody"><h3>Brainrot Contoh 2</h3><div class="meta">Mutasi: Contoh · Koleksi contoh</div><span class="status">AVAILABLE</span></div></article>
+<article class="card" data-status="collected" data-name="Brainrot contoh 3">
+<div class="art">💀</div><div class="cardbody"><h3>Brainrot Contoh 3</h3><div class="meta">Mutasi: Tiada · Koleksi contoh</div><span class="status collected">COLLECTED</span></div></article>
+</div>
+<div class="empty" id="empty">Tiada koleksi yang sepadan dengan carian.</div>
+</main>
+<footer>© 2026 KZ BRAINROT STORE · Galeri koleksi peminat, bukan laman rasmi Roblox.<br>Jangan kongsi kata laluan atau maklumat log masuk akaun Roblox.</footer>
+<script>
+const search=document.getElementById('search'),filter=document.getElementById('filter');
+function update(){
+ let shown=0; document.querySelectorAll('.card').forEach(card=>{
+  const matchName=card.dataset.name.toLowerCase().includes(search.value.toLowerCase());
+  const matchStatus=filter.value==='all'||card.dataset.status===filter.value;
+  card.style.display=matchName&&matchStatus?'':'none'; if(matchName&&matchStatus)shown++;
+ });
+ document.getElementById('empty').style.display=shown?'none':'block';
+}
+search.addEventListener('input',update);filter.addEventListener('change',update);
+</script>
+</body>
+</html>
